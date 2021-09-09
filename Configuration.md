@@ -1,6 +1,6 @@
 ## Environment Variables
 
-### Port
+### PORT
 
 The port the server will run on. Defaults to 3001.
 
